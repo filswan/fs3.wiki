@@ -7,7 +7,7 @@
 1. Set price
 1. Bind Wallet
 
-- Deal send process
+- Deal sending process
 1. swan client 
 
 ```shell
@@ -23,7 +23,9 @@ $> mc car generate <folder/file>
 config file or env @chi
 TBD
 
-1. send out deals
+1. Sending out deals
+
+Before sending out the deals, user need to have a wallet setup locally and pay for the deal. User can either running a local lotus node or ask a 3rd party payment gateway for payment.
 
 ``` shell
 $> mc send <folder/file> <miner_id>
@@ -44,7 +46,6 @@ $> mc config host add fs3 http://127.0.0.1:9000 minio miniostorage
 $> mc mb fs3/testbucket
 # copy a local file called file.txt inside of testbucket
 $> mc cp file.txt fs3/testbucket
-
 
 # Generate car for uploading
 $> mc car generate <folder/file>
